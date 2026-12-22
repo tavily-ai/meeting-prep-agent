@@ -62,7 +62,7 @@ class MeetingPlanner:
         )
         self.react_llm = ChatOpenAI(model="o3-mini-2025-01-31")
         self.fast_llm = ChatGroq(
-            api_key=os.getenv("GROQ_API_KEY"), model="llama-3.3-70b-versatile"
+            api_key=os.getenv("GROQ_API_KEY"), model="openai/gpt-oss-120b"
         )
 
         self.tavily_client = TavilyClient(api_key=os.getenv("TAVILY_API_KEY"))
